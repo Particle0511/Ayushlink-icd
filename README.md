@@ -1,3 +1,4 @@
+```markdown
 # AyushLink ICD
 
 A comprehensive healthcare application built with modern web technologies, integrating ICD (International Classification of Diseases) information with patient management systems.
@@ -43,7 +44,98 @@ A comprehensive healthcare application built with modern web technologies, integ
 
 ### Installation
 
-1. Clone the repository
+Clone the repository:
 ```bash
 git clone https://github.com/Particle0511/Ayushlink-icd.git
 cd Ayushlink-icd
+```
+
+Install Node.js dependencies:
+```bash
+npm install
+```
+
+Install Python dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+### Running the Project
+
+Development Mode:
+```bash
+npm run dev
+```
+
+Production Build:
+```bash
+npm run build
+npm start
+```
+
+Docker Deployment:
+```bash
+docker build -t ayushlink-icd .
+docker run -p 3000:3000 ayushlink-icd
+```
+
+## Project Structure
+
+```
+Ayushlink-icd/
+├── frontend/
+│   ├── index.html
+│   ├── styles/
+│   │   └── style.css
+│   └── scripts/
+│       └── app.js
+├── backend/
+│   ├── app.py
+│   ├── models/
+│   └── routes/
+├── docker/
+│   └── Dockerfile
+├── package.json
+├── requirements.txt
+└── README.md
+```
+
+## Usage
+
+### For Healthcare Professionals
+
+- Search for ICD codes using the search functionality
+- Access detailed disease information and classifications
+- Manage patient records efficiently
+- Export reports in various formats
+
+### API Endpoints
+
+```
+GET    /api/icd/search       - Search ICD codes
+GET    /api/patients         - List all patients
+POST   /api/patients         - Create new patient
+GET    /api/patients/:id     - Get patient details
+PUT    /api/patients/:id     - Update patient
+DELETE /api/patients/:id     - Delete patient
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch (git checkout -b feature/AmazingFeature)
+3. Commit your changes (git commit -m 'Add some AmazingFeature')
+4. Push to the branch (git push origin feature/AmazingFeature)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Contact
+
+Particle0511
+- GitHub: https://github.com/Particle0511
+- Email: sandeshjadhav0511@gmail.com
+- Project Link: https://github.com/Particle0511/Ayushlink-icd
+```
