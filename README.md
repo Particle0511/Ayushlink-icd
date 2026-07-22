@@ -1,4 +1,3 @@
-```markdown
 # AyushLink ICD
 
 A comprehensive healthcare application built with modern web technologies, integrating ICD (International Classification of Diseases) information with patient management systems.
@@ -44,14 +43,12 @@ A comprehensive healthcare application built with modern web technologies, integ
 
 ### Installation
 
-Clone the repository:
+1. Clone the repository
 ```bash
 git clone https://github.com/Particle0511/Ayushlink-icd.git
 cd Ayushlink-icd
-```
 
 Install Node.js dependencies:
-```bash
 npm install
 ```
 
@@ -139,3 +136,4 @@ Particle0511
 - Email: sandeshjadhav0511@gmail.com
 - Project Link: https://github.com/Particle0511/Ayushlink-icd
 ```
+
